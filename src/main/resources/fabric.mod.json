@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "nxy-client",
+  "version": "${version}",
+  "name": "NXY CLIENT",
+  "description": "Premium Client mit ClickGUI, Modulen, Keybinds und Config-Profilen (private Testumgebung).",
+  "authors": ["mailo_657"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["dev.nxy.client.NxyMod"],
+    "client": ["dev.nxy.client.NxyClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
